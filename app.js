@@ -9,7 +9,7 @@ function el(tag,txt,cls){const node=document.createElement(tag);if(txt!=null)nod
 function button(txt,fn,cls){const b=el("button",txt,cls);b.onclick=fn;return b}
 function link(txt,hash,cls){const a=el("a",txt,cls);a.href=hash;return a}
 let player;
-function play(id,area){if(player)player.pause();player=new Audio("audio/"+id+".mp3");player.play().catch(()=>{area.textContent="Запись не открылась. Повтори за преподавателем."})}
+function play(id,area){if(player)player.pause();player=new Audio("audio/"+id+".mp3?v=alina1");player.play().catch(()=>{area.textContent="Запись не открылась. Повтори за преподавателем."})}
 const card=document.querySelector("#card"), nameField=document.querySelector("#studentName"),ageField=document.querySelector("#age");
 document.querySelector("#profile").onclick=()=>{nameField.value=state.name??student.name;ageField.value=state.age??student.age;card.showModal()};
 card.onclose=()=>{if(card.returnValue==="save"){state.name=nameField.value.trim();state.age=ageField.value;save();render()}};
@@ -61,3 +61,4 @@ function mirrorGuide(){
 }
 
 render();
+
